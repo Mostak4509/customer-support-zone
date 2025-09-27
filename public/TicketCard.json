@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "title": "Lost Ticket Issue",
+    "description": "Customer misplaced their ticket and needs a duplicate.",
+    "customer_name": "Rahim Uddin",
+    "priority": "High",
+    "status": "Open",
+    "created_at": "2025-09-25T09:10:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment Not Processed",
+    "description": "Customer’s mobile banking payment did not reflect.",
+    "customer_name": "Ayesha Khan",
+    "priority": "High",
+    "status": "In Progress",
+    "created_at": "2025-09-25T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Seat Change Request",
+    "description": "Customer requested to change seat due to visibility issues.",
+    "customer_name": "Mehedi Hasan",
+    "priority": "Medium",
+    "status": "Open",
+    "created_at": "2025-09-25T09:20:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Refund Request",
+    "description": "Customer asked for refund as event got postponed.",
+    "customer_name": "Sadia Rahman",
+    "priority": "High",
+    "status": "Open",
+    "created_at": "2025-09-25T09:25:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Extra Ticket Needed",
+    "description": "Customer wants to buy 2 more tickets together with old booking.",
+    "customer_name": "Kamrul Islam",
+    "priority": "Low",
+    "status": "Completed",
+    "created_at": "2025-09-25T09:30:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Wrong Name Printed",
+    "description": "Ticket shows incorrect spelling of customer’s name.",
+    "customer_name": "Nusrat Jahan",
+    "priority": "Medium",
+    "status": "In Progress",
+    "created_at": "2025-09-25T09:35:00Z"
+  },
+  {
+    "id": 7,
+    "title": "VIP Access Request",
+    "description": "Customer wants to upgrade ticket to VIP access.",
+    "customer_name": "Shafiqul Alam",
+    "priority": "High",
+    "status": "Open",
+    "created_at": "2025-09-25T09:40:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Duplicate Payment Issue",
+    "description": "Payment deducted twice for the same ticket booking.",
+    "customer_name": "Moumita Akter",
+    "priority": "High",
+    "status": "In Review",
+    "created_at": "2025-09-25T09:45:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Event Entry Problem",
+    "description": "Customer unable to scan QR code at the gate.",
+    "customer_name": "Tanvir Hossain",
+    "priority": "High",
+    "status": "Resolved",
+    "created_at": "2025-09-25T09:50:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Ticket Delivery Delay",
+    "description": "Customer did not receive physical ticket on time.",
+    "customer_name": "Sharmin Sultana",
+    "priority": "Medium",
+    "status": "Open",
+    "created_at": "2025-09-25T09:55:00Z"
+  }
+]
